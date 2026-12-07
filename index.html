@@ -1,0 +1,906 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#102c25"><meta name="description" content="The Venn — a connected hospitality experience by TRACI Digital Agency.">
+  <title>The Venn — A Connected Hospitality Experience</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+  :root{--forest:#102c25;--deep:#091c18;--green:#244e40;--sage:#b8c6b5;--ivory:#f3f0e8;--paper:#e9e6dc;--gold:#c5a979;--ink:#1e2924;--muted:#849087;--line:rgba(244,242,233,.18);--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',Arial,sans-serif}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--deep);color:var(--ivory);font-family:var(--sans);font-size:14px}button{font:inherit;cursor:pointer}a{color:inherit;text-decoration:none}.topbar{height:76px;position:fixed;z-index:20;inset:0 0 auto;display:flex;align-items:center;justify-content:space-between;padding:0 5vw;background:linear-gradient(180deg,rgba(16,13,11,.9),rgba(16,13,11,.18));border-bottom:1px solid rgba(255,255,255,.08)}.brand{display:flex;align-items:center;gap:12px}.brandmark{width:36px;height:36px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-family:var(--serif);font-size:20px}.brand-name{font-family:var(--serif);font-size:22px;letter-spacing:.14em}.brand-sub{font-size:8px;letter-spacing:.2em;color:#bac1b8;margin-top:3px}.brand>span:last-child{display:flex;flex-direction:column;min-width:0}.brand-name{display:block;font-size:clamp(13px,1.55vw,22px);white-space:nowrap;line-height:1.15}.brand-sub{display:block;line-height:1.4;white-space:nowrap}.persona-signature{display:flex;align-items:center;gap:0;margin:14px 0 20px}.persona-identity{display:inline-flex;align-items:baseline;flex-wrap:wrap;gap:0}.persona-identity b{font-size:14px}.persona-separator{font-size:13px;color:#7b847d}.persona-identity small{display:inline;font-size:12px;color:#526057}.nav{display:flex;align-items:center;gap:28px}.nav button,.nav a{border:0;background:none;color:#d5d9d2;font-size:10px;letter-spacing:.12em;text-transform:uppercase;padding:12px 0}.nav button:hover,.nav button.active{color:var(--gold)}.nav .nav-cta{border:1px solid rgba(197,169,121,.7);padding:12px 16px;color:var(--gold)}.menu-toggle{display:none;background:none;border:1px solid var(--line);color:white;padding:8px 10px}.screen{display:none;min-height:100vh;padding-top:76px}.screen.active{display:block;animation:reveal .55s ease both}@keyframes reveal{from{opacity:.4;transform:translateY(9px)}to{opacity:1;transform:none}}.hero{min-height:calc(100vh - 76px);position:relative;display:flex;align-items:end;padding:9vh 9vw 10vh;overflow:hidden;background:linear-gradient(90deg,rgba(16,13,11,.87),rgba(16,13,11,.28) 66%,rgba(16,13,11,.12)),linear-gradient(0deg,rgba(16,13,11,.65),transparent 60%),url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=2400&q=88') center 55%/cover}.hero:after{content:'';position:absolute;inset:18px;border:1px solid rgba(238,229,207,.25);pointer-events:none}.hero-copy{position:relative;z-index:1;max-width:700px}.eyebrow{display:flex;gap:11px;align-items:center;color:var(--gold);letter-spacing:.22em;font-size:9px;text-transform:uppercase}.eyebrow:before{content:'';width:28px;height:1px;background:var(--gold)}h1,h2,h3,p{margin-top:0}h1{font:400 clamp(48px,7.2vw,98px)/.99 var(--serif);letter-spacing:-.035em;margin:24px 0}.hero-copy p{max-width:490px;color:#d1d7d0;font-size:15px;line-height:1.8}.actions{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}.btn{padding:14px 20px;border:1px solid var(--gold);background:var(--gold);color:var(--deep);font-size:9px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;transition:.2s}.btn:hover{background:#d8c39b;transform:translateY(-2px)}.btn.ghost{background:transparent;color:var(--ivory);border-color:rgba(255,255,255,.48)}.hero-note{position:absolute;z-index:1;right:10vw;bottom:12vh;color:#d0d4ca;text-align:right;font-size:9px;line-height:1.8;letter-spacing:.16em;text-transform:uppercase}.hero-note b{color:var(--gold);font-weight:500}.section{padding:96px 7vw;background:var(--ivory);color:var(--ink)}.section.dark{background:var(--forest);color:var(--ivory)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:36px}.section-head h2,.page-title{font:400 clamp(34px,5vw,58px)/1.1 var(--serif);margin:14px 0 0}.section-head p{max-width:390px;color:#7a847c;line-height:1.7;margin:0}.spaces{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.space-card{position:relative;min-height:330px;overflow:hidden;background:#29443a;cursor:pointer}.space-card img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;transition:transform .6s}.space-card:after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,rgba(16,13,11,.88),transparent 66%)}.space-card:hover img{transform:scale(1.045)}.space-info{position:absolute;z-index:1;bottom:23px;left:24px;right:20px;color:white}.space-info span{font-size:9px;color:var(--gold);letter-spacing:.18em;text-transform:uppercase}.space-info h3{font:400 26px var(--serif);margin:9px 0}.space-info p{color:#dae0d8;font-size:12px;line-height:1.6;margin:0;max-width:320px}.space-card .arrow{position:absolute;right:22px;top:22px;z-index:1;color:white;font-size:20px}.rooms-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.room-card{background:#fff;box-shadow:0 8px 30px rgba(40,25,16,.07)}.room-card img{width:100%;height:235px;object-fit:cover;display:block}.room-copy{padding:21px}.room-copy .tag{color:#8d7652;text-transform:uppercase;letter-spacing:.15em;font-size:8px}.room-copy h3{font:400 25px var(--serif);margin:9px 0}.room-copy p{color:#737c74;font-size:12px;line-height:1.7;min-height:42px}.features{display:flex;gap:7px;flex-wrap:wrap;margin:15px 0 20px}.features span{border:1px solid #dcded5;padding:6px 8px;font-size:9px;color:#58655b}.text-button{background:none;border:0;border-bottom:1px solid var(--gold);padding:8px 0;color:var(--forest);font-size:9px;font-weight:700;letter-spacing:.12em}.concept{font-size:9px;color:#a6b4a7;letter-spacing:.12em;text-transform:uppercase}.split{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.guest-image{height:510px;position:relative;background:url('https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=1200&q=85') center/cover}.guest-image:after{content:'ILLUSTRATIVE CONCEPT';position:absolute;bottom:16px;left:18px;font-size:8px;letter-spacing:.14em}.guest-panel{background:#f8f6ef;color:var(--ink);padding:32px;max-width:520px}.guest-panel .eyebrow{font-size:8px}.guest-panel h3{font:400 30px var(--serif);margin:12px 0 6px}.guest-panel p{font-size:12px;color:#758078;line-height:1.7}.stayline{display:grid;grid-template-columns:1fr 1fr;border-block:1px solid #dfe0d7;padding:14px 0;margin:20px 0}.stayline label{font-size:8px;letter-spacing:.13em;color:#7c867e;text-transform:uppercase}.stayline b{display:block;font-size:12px;margin-top:6px}.service-list{display:grid;grid-template-columns:1fr 1fr;gap:9px}.service{border:1px solid #d8ddd4;background:transparent;text-align:left;padding:13px;color:var(--ink)}.service:hover{border-color:#9a8056;background:#f0eee4}.service b{display:block;font-size:11px;margin-bottom:4px}.service small{font-size:9px;color:#7e887f}.feedback{margin-top:16px;border-top:1px solid #dfe0d7;padding-top:15px;font-size:10px}.feedback button{background:none;border:0;color:#916e35;font-size:17px;margin-left:6px}.ops-layout{display:grid;grid-template-columns:220px 1fr;min-height:620px;background:#f1f1eb;color:#22362e}.ops-rail{background:#14392e;padding:28px 18px;color:#e5e9df}.ops-brand{font:20px var(--serif);letter-spacing:.1em;margin-bottom:7px}.ops-label{font-size:8px;letter-spacing:.12em;color:#9caa9b;margin-bottom:33px}.ops-link{padding:12px 10px;font-size:10px;color:#c7d0c5;border-left:2px solid transparent}.ops-link.on{color:white;background:#214b3e;border-color:var(--gold)}.ops-main{padding:34px}.ops-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:25px}.ops-top h2{font:400 28px var(--serif);margin:0}.ops-kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.kpi,.ops-box{background:white;padding:18px;border:1px solid #e3e6df}.kpi small{display:block;color:#778179;font-size:8px;letter-spacing:.12em;text-transform:uppercase}.kpi b{display:block;font:25px var(--serif);margin-top:9px;color:#183d30}.ops-lower{display:grid;grid-template-columns:1.4fr 1fr;gap:12px;margin-top:12px}.ops-box h3{font:18px var(--serif);margin-bottom:15px}.table{width:100%;font-size:10px;border-collapse:collapse}.table th{text-align:left;color:#7f8b81;font-weight:500;font-size:8px;text-transform:uppercase;letter-spacing:.08em;padding:8px 4px;border-bottom:1px solid #e5e8e1}.table td{padding:10px 4px;border-bottom:1px solid #eff0ec}.status{color:#427454}.status.warn{color:#a77339}.alert{display:flex;gap:10px;padding:12px 0;border-bottom:1px solid #ebeee8;font-size:10px;line-height:1.5}.alert i{width:6px;height:6px;background:var(--gold);border-radius:50%;margin-top:4px;flex:none}.ecosystem{display:grid;grid-template-columns:1fr 190px 1fr;gap:20px;align-items:center}.eco-col{display:grid;gap:11px}.eco-node{padding:17px 18px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.035);display:flex;align-items:center;gap:13px}.eco-icon{width:30px;height:30px;border:1px solid var(--gold);color:var(--gold);display:grid;place-items:center;font:16px var(--serif)}.eco-node b{font:17px var(--serif)}.eco-node small{display:block;color:#aab8ab;font-size:9px;margin-top:4px}.eco-core{width:170px;height:170px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;text-align:center;margin:auto;box-shadow:0 0 0 14px rgba(197,169,121,.05),0 0 0 28px rgba(197,169,121,.025)}.eco-core b{font:28px var(--serif);letter-spacing:.1em}.eco-core small{display:block;color:var(--gold);font-size:8px;letter-spacing:.14em;margin-top:4px}.footer{padding:26px 7vw;background:#071713;color:#aeb7ac;display:flex;justify-content:space-between;font-size:9px;letter-spacing:.1em;text-transform:uppercase}.modal-back{position:fixed;z-index:50;inset:0;background:rgba(3,14,11,.78);display:none;place-items:center;padding:20px}.modal-back.open{display:grid}.modal{background:var(--ivory);color:var(--ink);width:min(680px,100%);max-height:90vh;overflow:auto;position:relative}.modal-close{position:absolute;right:13px;top:13px;z-index:2;width:34px;height:34px;border:0;background:rgba(16,13,11,.75);color:white;font-size:20px}.modal-image{width:100%;height:270px;object-fit:cover;display:block}.modal-body{padding:27px}.modal-body h2{font:400 34px var(--serif);margin:12px 0}.modal-body p{color:#69766d;line-height:1.75;font-size:13px}.form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}.field label{display:block;font-size:9px;color:#68756c;margin-bottom:6px}.field input,.field select,.field textarea{width:100%;padding:11px;background:white;border:1px solid #d6ddd4;color:var(--ink);font:12px var(--sans)}.field textarea{min-height:90px;resize:vertical}.feedback-note{font-size:10px;color:#526d58;min-height:18px;margin-top:10px}.mobile-nav{display:none}
+  @media(max-width:900px){.nav{gap:14px}.nav button{font-size:8px}.spaces{grid-template-columns:repeat(2,1fr)}.rooms-grid{grid-template-columns:repeat(2,1fr)}.ops-layout{grid-template-columns:170px 1fr}.ops-main{padding:20px}.ops-kpis{grid-template-columns:repeat(2,1fr)}.ecosystem{grid-template-columns:1fr 140px 1fr;gap:10px}.eco-core{width:125px;height:125px}}
+  @media(max-width:650px){.topbar{height:64px;padding:0 20px}.brand-name{font-size:19px}.menu-toggle{display:block}.nav{display:none;position:absolute;top:64px;left:0;right:0;background:#0b211b;padding:15px 22px 23px;align-items:stretch;flex-direction:column;gap:0}.nav.open{display:flex}.nav button,.nav a{text-align:left;font-size:10px;border-bottom:1px solid var(--line);padding:13px 0}.nav .nav-cta{border:0;padding:13px 0}.screen{padding-top:64px}.hero{min-height:calc(92vh - 64px);padding:8vh 8vw;background-position:60% center}.hero:after{inset:10px}.hero-note{display:none}.hero-copy p{font-size:13px}.section{padding:67px 6vw}.section-head{display:block}.section-head p{margin-top:17px}.spaces,.rooms-grid{grid-template-columns:1fr}.space-card{min-height:290px}.room-card img{height:220px}.split{grid-template-columns:1fr;gap:25px}.guest-image{height:300px}.guest-panel{padding:22px}.ops-layout{grid-template-columns:1fr}.ops-rail{padding:14px;display:flex;align-items:center;gap:12px;overflow:auto}.ops-brand{font-size:15px;margin:0;white-space:nowrap}.ops-label{display:none}.ops-link{white-space:nowrap;padding:8px}.ops-main{padding:14px}.ops-top h2{font-size:22px}.ops-kpis{gap:6px}.kpi{padding:12px}.kpi b{font-size:21px}.ops-lower{grid-template-columns:1fr}.ecosystem{grid-template-columns:1fr}.eco-core{grid-row:1;width:130px;height:130px;margin:8px auto 20px}.eco-col{grid-template-columns:1fr 1fr}.eco-node{padding:12px 9px;gap:8px}.eco-node b{font-size:14px}.eco-node small{font-size:8px}.eco-icon{width:25px;height:25px}.footer{display:block;line-height:2}.form-row{grid-template-columns:1fr}.modal-image{height:205px}}
+  /* Focused small-screen refinements for the operations and ecosystem views. */
+  @media(max-width:900px){
+    .ops-layout,.ops-main,.ops-box{min-width:0}
+    .ops-top{gap:12px;flex-wrap:wrap}
+    .ops-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .ecosystem{min-width:0}
+    .eco-col{min-width:0}
+    .eco-node{min-width:0}
+    .eco-node>span:last-child{min-width:0}
+    .eco-node b,.eco-node small{overflow-wrap:anywhere}
+  }
+  @media(max-width:650px){
+    .ops-layout{width:100%;grid-template-columns:minmax(0,1fr)}
+    .ops-rail{min-width:0;max-width:100%;scrollbar-width:thin}
+    .ops-main{padding:clamp(12px,4vw,18px)}
+    .ops-top{align-items:flex-start}
+    .ops-top .concept{max-width:100%;line-height:1.5}
+    .ops-lower{grid-template-columns:minmax(0,1fr)}
+    .ops-box{padding:clamp(12px,4vw,18px);overflow:hidden}
+    .table{table-layout:fixed;font-size:9px}
+    .table th,.table td{overflow-wrap:anywhere;padding:9px 3px}
+    .table th:first-child,.table td:first-child{width:15%}
+    .table th:nth-child(2),.table td:nth-child(2){width:40%}
+    .table th:nth-child(3),.table td:nth-child(3){width:45%}
+    .ecosystem{grid-template-columns:minmax(0,1fr);gap:0}
+    .eco-core{grid-row:auto;margin:10px auto 26px}
+    .eco-col{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
+    .eco-node{padding:11px 8px;gap:7px}
+    .eco-node b{font-size:clamp(12px,3.6vw,14px)}
+    .eco-node small{font-size:8px;line-height:1.4}
+  }
+  @media(max-width:380px){
+    .eco-col{grid-template-columns:minmax(0,1fr)}
+    .eco-node{padding:12px;gap:10px}
+    .eco-node b{font-size:14px}
+    .eco-node small{font-size:9px}
+    .ops-rail{gap:8px;padding:12px}
+    .ops-link{font-size:9px;padding:8px 7px}
+  }
+  .ops-layout{min-height:0;align-items:stretch}
+  .ops-rail{position:sticky;top:92px;align-self:start;max-height:calc(100vh - 112px);overflow-y:auto;z-index:4}
+  .ops-nav{display:grid;gap:4px}
+  button.ops-link{display:block;width:100%;border:0;border-left:2px solid transparent;background:transparent;color:#c7d0c5;text-align:left;cursor:pointer}
+  button.ops-link:hover,button.ops-link:focus-visible{background:#214b3e;color:white}
+  button.ops-link.on{color:white;background:#214b3e;border-left-color:var(--gold)}
+  .ops-content{display:grid;gap:14px}
+  .ops-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  .ops-filters{display:flex;gap:6px;flex-wrap:wrap}
+  .ops-filter{border:1px solid #d8dfd5;background:#fff;padding:8px 11px;color:#475a4e;font-size:9px;letter-spacing:.08em;text-transform:uppercase}
+  .ops-filter.active{background:#173d30;color:#fff;border-color:#173d30}
+  .ops-room-list,.ops-task-list{display:grid;gap:8px}
+  .ops-room-row{display:grid;grid-template-columns:1fr auto;align-items:center;gap:10px;width:100%;border:1px solid #e3e6df;background:#fff;padding:14px;text-align:left;color:#23382f}
+  .ops-room-row:hover,.ops-room-row.selected{border-color:#9b8054;box-shadow:0 0 0 1px #9b8054}
+  .ops-room-row b{font-size:12px}.ops-room-row small{display:block;color:#78847a;font-size:9px;margin-top:4px}
+  .ops-detail{background:#fff;border:1px solid #dfe4dc;padding:18px;line-height:1.6}
+  .ops-detail h3{font:22px var(--serif);margin:0 0 8px}
+  .ops-detail p{color:#718076;font-size:11px;margin:0 0 10px}
+  .ops-task{display:grid;grid-template-columns:1fr auto;align-items:center;gap:12px;background:#fff;border:1px solid #e3e6df;padding:16px}
+  .ops-task h3{font:17px var(--serif);margin:0 0 5px}.ops-task p{font-size:10px;color:#758178;line-height:1.5;margin:0}
+  .ops-action{border:1px solid #315d49;background:#315d49;color:#fff;padding:9px 11px;font-size:8px;letter-spacing:.1em;text-transform:uppercase}
+  .ops-action.secondary{border-color:#d1d8ce;background:transparent;color:#385344}
+  .ops-room-list .status,.ops-task .status{font-size:9px;letter-spacing:.06em;text-transform:uppercase}
+  @media(max-width:650px){
+    .ops-layout{grid-template-columns:minmax(0,1fr)}
+    .ops-lower{grid-template-columns:minmax(0,1fr)!important}
+    .ops-rail{top:64px;max-height:70px;overflow-x:auto;overflow-y:hidden;white-space:nowrap;scrollbar-width:thin}
+    .ops-nav{display:flex;align-items:center;gap:6px;width:max-content}
+    button.ops-link{width:auto;white-space:nowrap;padding:9px 10px;font-size:9px}
+    .ops-main{min-width:0}
+    .ops-content{gap:10px}
+    .ops-room-row,.ops-task{padding:12px}
+    .ops-top{position:relative}
+  }
+  @media(max-width:380px){.ops-filter{padding:8px 8px;font-size:8px}.ops-task{grid-template-columns:minmax(0,1fr)}.ops-action{justify-self:start}}
+  .room-preview-strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;padding:0 4px 4px;background:#fff}
+  .room-preview-strip button{border:0;padding:0;height:55px;overflow:hidden;background:#d8ddd4;opacity:.8}
+  .room-preview-strip button:hover,.room-preview-strip button:focus-visible{opacity:1;outline:1px solid var(--gold);outline-offset:-1px}
+  .room-preview-strip img{display:block;width:100%;height:100%;object-fit:cover}
+  .room-tour{background:#102c25;color:#f3f0e8}
+  .tour-viewer{height:clamp(230px,42vw,390px);position:relative;overflow:hidden;touch-action:pan-y;cursor:grab;background:#18352c}
+  .tour-viewer:active{cursor:grabbing}
+  .tour-viewer>img{display:block;width:100%;height:100%;object-fit:cover;user-select:none;pointer-events:none;transition:opacity .2s,transform .45s}
+  .panorama-track{width:532%;height:100%;display:flex;transition:transform .42s cubic-bezier(.22,.7,.2,1);will-change:transform}
+  .panorama-track img{display:block;flex:0 0 18.796992%;width:18.796992%;height:100%;object-fit:cover;filter:saturate(.86) contrast(.97) brightness(.92);user-select:none;pointer-events:none}
+  .panorama-track img:not(:first-child){margin-left:-5.263158%;-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 28%,#000 100%);mask-image:linear-gradient(90deg,transparent 0%,#000 28%,#000 100%)}
+  .panorama-track img:not(:first-child):not(:last-child){-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 28%),linear-gradient(90deg,#000 0%,#000 72%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent 0%,#000 28%),linear-gradient(90deg,#000 0%,#000 72%,transparent 100%);mask-composite:intersect}
+  .panorama-track img:first-child{-webkit-mask-image:linear-gradient(90deg,#000 0%,#000 72%,transparent 100%);mask-image:linear-gradient(90deg,#000 0%,#000 72%,transparent 100%)}
+  .tour-viewer.is-turning>img{transform:scale(1.035)}
+  .tour-shade{position:absolute;inset:0;background:linear-gradient(0deg,rgba(5,18,14,.7),transparent 38%,rgba(5,18,14,.12));pointer-events:none}
+  .tour-badge{position:absolute;top:16px;left:16px;background:rgba(16,13,11,.78);border:1px solid rgba(197,169,121,.65);color:#dfc99e;padding:9px 11px;font-size:8px;letter-spacing:.14em;text-transform:uppercase}
+  .tour-direction{position:absolute;bottom:16px;left:18px;color:#fff;font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+  .tour-nav{position:absolute;inset:50% 14px auto;transform:translateY(-50%);display:flex;justify-content:space-between;pointer-events:none}
+  .tour-nav button{pointer-events:auto;width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.7);color:white;background:rgba(16,13,11,.52);font-size:19px}
+  .tour-controls{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;border-top:1px solid rgba(255,255,255,.13)}
+  .tour-dots{display:flex;align-items:center;gap:7px}
+  .tour-dots button{width:7px;height:7px;border-radius:50%;border:0;padding:0;background:#718278}
+  .tour-dots button.active{background:var(--gold);box-shadow:0 0 0 3px rgba(197,169,121,.2)}
+  .tour-count{font-size:9px;color:#cbd4ca;letter-spacing:.1em;white-space:nowrap}
+  .tour-play{border:1px solid rgba(197,169,121,.75);color:var(--gold);background:transparent;padding:9px 11px;font-size:8px;letter-spacing:.1em;text-transform:uppercase}
+  .tour-thumbs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;margin:15px 0 19px}
+  .tour-thumbs button{position:relative;height:68px;padding:0;border:1px solid transparent;background:#102c25;overflow:hidden}
+  .tour-thumbs button.active{border-color:var(--gold)}
+  .tour-thumbs img{width:100%;height:100%;object-fit:cover;opacity:.78}
+  .tour-thumbs button.active img,.tour-thumbs button:hover img{opacity:1}
+  .tour-thumbs span{position:absolute;left:5px;bottom:5px;color:white;font-size:7px;letter-spacing:.08em;text-shadow:0 1px 4px #000}
+  .tour-note{font-size:9px;color:#829188;line-height:1.5;margin:9px 0 16px}
+  .modal-back.tour-open{padding:0;background:rgba(2,10,8,.94)}
+  .modal-back.tour-open.open{animation:tour-dim-in .45s ease both}
+  @keyframes tour-dim-in{from{background:rgba(2,10,8,0)}to{background:rgba(2,10,8,.94)}}
+  .tour-open .modal{width:100%;height:100dvh;max-height:100dvh;max-width:none;overflow:hidden;background:#071713;color:var(--ivory);position:relative}
+  .tour-open .modal-close{position:fixed;top:18px;right:20px;width:42px;height:42px;border:1px solid rgba(255,255,255,.65);background:rgba(5,19,15,.45);font-size:24px}
+  .immersive-stage{height:100dvh;min-height:100vh;position:relative;overflow:hidden;opacity:1;transition:height .7s cubic-bezier(.2,.7,.2,1),opacity .55s ease}
+  .immersive-stage .room-tour,.immersive-stage .tour-viewer{width:100%;height:100%;min-height:100vh}
+  .immersive-stage .tour-viewer{animation:tour-reveal 1s cubic-bezier(.2,.7,.2,1) both}
+  @keyframes tour-reveal{from{opacity:.35;transform:scale(1.035)}to{opacity:1;transform:scale(1)}}
+  .immersive-stage .tour-viewer>img{height:100%;object-fit:cover}
+  .immersive-stage .tour-shade{background:linear-gradient(0deg,rgba(4,16,12,.8),transparent 30%,rgba(4,16,12,.28)),linear-gradient(90deg,rgba(4,16,12,.22),transparent 45%,rgba(4,16,12,.16))}
+  .immersive-stage .tour-badge{top:26px;left:30px;background:rgba(16,13,11,.52);font-size:9px}
+  .immersive-stage .tour-direction{left:clamp(24px,7vw,100px);bottom:clamp(132px,18vh,190px);font:400 clamp(31px,5vw,66px)/1.1 var(--serif);letter-spacing:0;text-transform:none;text-shadow:0 2px 24px rgba(0,0,0,.6)}
+  .immersive-stage .tour-nav{inset:50% 28px auto}
+  .immersive-stage .tour-nav button{width:48px;height:48px;font-size:24px;background:rgba(5,19,15,.35);backdrop-filter:blur(8px)}
+  .immersive-header{position:absolute;z-index:3;top:23px;left:clamp(24px,7vw,100px);right:88px;display:flex;align-items:center;justify-content:space-between;gap:18px;color:#f3f0e8}
+  .immersive-kicker{font-size:9px;letter-spacing:.19em;text-transform:uppercase;color:#e0c990}
+  .immersive-header button{border:1px solid rgba(255,255,255,.6);background:rgba(16,13,11,.35);color:#fff;padding:12px 15px;font-size:9px;letter-spacing:.11em;text-transform:uppercase;backdrop-filter:blur(8px)}
+  .immersive-hint{position:absolute;z-index:3;left:clamp(24px,7vw,100px);bottom:126px;color:#e3e7df;font-size:10px;letter-spacing:.08em}
+  .immersive-stage.first-lap .immersive-hint{opacity:0}
+  .immersive-hint{transition:opacity .6s ease}
+  .immersive-stage .tour-controls{position:absolute;z-index:3;left:clamp(24px,7vw,100px);right:clamp(24px,7vw,100px);bottom:25px;max-width:820px;padding:13px 16px;background:rgba(5,19,15,.56);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(10px)}
+  .immersive-stage.first-lap .tour-nav,.immersive-stage.first-lap .tour-controls,.immersive-stage.first-lap .immersive-actions{opacity:0;visibility:hidden;pointer-events:none;transform:translateY(12px)}
+  .immersive-stage .tour-nav,.immersive-stage .tour-controls,.immersive-stage .immersive-actions{transition:opacity .65s ease,transform .65s cubic-bezier(.2,.7,.2,1),visibility .65s}
+  .immersive-stage.second-lap .tour-nav,.immersive-stage.second-lap .tour-controls,.immersive-stage.second-lap .immersive-actions{animation:tour-cta-in .7s cubic-bezier(.2,.7,.2,1) both}
+  @keyframes tour-cta-in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+  .tour-details-panel{height:0;max-height:0;overflow:hidden;opacity:0;background:var(--ivory);color:var(--ink);transition:max-height .7s cubic-bezier(.2,.7,.2,1),opacity .45s ease}
+  .tour-open.details-mode .immersive-stage{height:0;min-height:0;opacity:0;pointer-events:none}
+  .tour-open.details-mode .tour-details-panel{height:100dvh;max-height:100dvh;overflow-y:auto;opacity:1}
+  .tour-details-head{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:clamp(24px,5vw,60px) clamp(24px,8vw,110px) 0}
+  .tour-details-head p{color:#738077;font-size:10px;letter-spacing:.12em;text-transform:uppercase;margin:0}
+  .tour-details-head button{border:1px solid #244e40;background:#244e40;color:#fff;padding:12px 16px;font-size:9px;letter-spacing:.11em;text-transform:uppercase}
+  .tour-details-panel .modal-body{max-width:1050px;padding:28px clamp(24px,8vw,110px) 70px;margin:0 auto}
+  .tour-details-panel .modal-body h2{font-size:clamp(36px,5vw,60px)}
+  .tour-details-panel .modal-body>p{max-width:720px;font-size:14px}
+  .immersive-actions{display:flex;align-items:center;gap:9px}
+  .immersive-header button.tour-keep{border-color:rgba(197,169,121,.8);color:#f2dfb4}
+  .immersive-header button.tour-keep[aria-pressed="true"]{background:rgba(197,169,121,.22);border-color:var(--gold)}
+  .tour-speed{border:1px solid rgba(255,255,255,.4);background:rgba(16,13,11,.65);color:#fff;padding:8px 7px;font:8px var(--sans);letter-spacing:.06em;text-transform:uppercase}
+  .tour-controls .tour-speed{margin-left:auto}
+  .scene-hotspot{position:absolute;z-index:3;display:flex;align-items:center;gap:7px;transform:translate(-50%,-50%);border:0;background:transparent;color:#fff;padding:4px;text-align:left}
+  .scene-hotspot{animation:hotspot-arrive .55s .35s cubic-bezier(.2,.7,.2,1) both}
+  @keyframes hotspot-arrive{from{opacity:0;transform:translate(-50%,-42%) scale(.92)}to{opacity:1;transform:translate(-50%,-50%) scale(1)}}
+  .hotspot-marker{display:grid;place-items:center;width:32px;height:32px;border:1px solid rgba(255,255,255,.9);border-radius:50%;background:rgba(35,22,15,.8);color:#e4d0a5;font-size:18px;box-shadow:0 0 0 6px rgba(255,255,255,.13);transition:transform .2s,background .2s}
+  .scene-hotspot:hover .hotspot-marker,.scene-hotspot[aria-expanded="true"] .hotspot-marker{transform:scale(1.12);background:#c5a979;color:#102c25}
+  .hotspot-label{padding:7px 9px;background:rgba(5,20,15,.68);border:1px solid rgba(255,255,255,.35);backdrop-filter:blur(7px);font-size:8px;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+  @media(prefers-reduced-motion:reduce){.modal-back.tour-open.open,.immersive-stage .tour-viewer,.immersive-stage.second-lap .tour-nav,.immersive-stage.second-lap .tour-controls,.immersive-stage.second-lap .immersive-actions,.scene-hotspot{animation:none!important}.immersive-stage .tour-viewer,.immersive-stage .tour-nav,.immersive-stage .tour-controls,.immersive-stage .immersive-actions,.immersive-stage .panorama-track{transition:none!important}}
+  .hotspot-popover{position:absolute;z-index:5;left:clamp(16px,8vw,110px);bottom:clamp(96px,16vh,180px);width:min(320px,calc(100% - 32px));padding:18px 20px;background:rgba(16,13,11,.94);border:1px solid rgba(197,169,121,.65);color:#f3f0e8;box-shadow:0 16px 48px rgba(0,0,0,.25);backdrop-filter:blur(12px)}
+  .hotspot-popover[hidden]{display:none}
+  .hotspot-popover b{display:block;font:20px var(--serif);margin-bottom:6px}
+  .hotspot-popover p{color:#cbd4ca;font-size:11px;line-height:1.6;margin:0}
+  .hotspot-close{position:absolute;right:8px;top:7px;border:0;background:none;color:#e6ddc9;font-size:18px}
+  @media(max-width:650px){.immersive-stage .tour-badge{left:18px;top:18px;font-size:7px;padding:8px}.immersive-header{left:18px;right:66px;top:64px;align-items:flex-start;flex-direction:column;gap:8px}.immersive-header button{padding:9px 11px;font-size:8px}.immersive-actions{flex-wrap:wrap;gap:6px}.immersive-stage .tour-direction{left:22px;bottom:150px;font-size:36px}.immersive-stage .tour-nav{inset:52% 10px auto}.immersive-stage .tour-nav button{width:40px;height:40px}.immersive-hint{left:22px;bottom:126px;font-size:8px}.immersive-stage .tour-controls{left:14px;right:14px;bottom:16px;padding:10px;display:grid;grid-template-columns:1fr auto auto;gap:7px}.immersive-stage .tour-dots{grid-column:1/-1}.immersive-stage .tour-count{font-size:8px}.immersive-stage .tour-play{padding:8px;font-size:7px}.immersive-stage .tour-speed{padding:7px 5px;font-size:7px}.scene-hotspot{gap:4px}.hotspot-marker{width:28px;height:28px}.hotspot-label{max-width:115px;overflow:hidden;text-overflow:ellipsis;font-size:7px;padding:6px}.hotspot-popover{left:16px;bottom:112px}.tour-details-head{align-items:flex-start;flex-direction:column;padding-top:72px}.tour-details-head button{font-size:8px}.tour-details-panel .modal-body{padding-top:22px}}
+  @media(max-width:650px){.tour-viewer{height:245px}.tour-controls{padding:10px}.tour-play{padding:8px;font-size:7px}.tour-thumbs button{height:58px}.room-preview-strip button{height:48px}}
+  </style>
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="#lobby" aria-label="Hotel virtual lobby"><span class="brandmark">V</span><span><span class="brand-name">THE VENN</span><span class="brand-sub">A CONNECTED HOSPITALITY EXPERIENCE</span></span></a><button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button><nav class="nav" id="nav"><button data-go="lobby" data-nav-lobby>The Lobby</button><button data-go="explore" data-nav-explore>Explore</button><button data-go="rooms" data-nav-rooms>Rooms</button><button data-go="guest" data-guest-label>Venn Guest</button><button data-go="operations">Operations</button><button data-go="intelligence">Intelligence</button><button class="nav-cta" data-go="rooms">Begin your stay ↗</button></nav></header>
+  <main>
+    <section class="screen active" id="lobby"><div class="hero"><div class="hero-copy"><div class="eyebrow" data-hotel-eyebrow>A new way to experience hospitality</div><h1>Stay in the<br>space between.</h1><p>Welcome to The Venn — where thoughtful spaces, considered service and connected technology come together around you.</p><div class="actions"><button class="btn" data-go="explore" data-hotel-primary-action>Enter the experience&nbsp; ↗</button><button class="btn ghost" data-go="rooms" data-hotel-secondary-action>Discover your stay</button></div></div><div class="hero-note"><b>TRACI DIGITAL AGENCY</b><br>Strategy × Technology × Design<br><span class="concept">Independent concept demonstration</span></div></div><div class="section"><div class="section-head"><div><div class="eyebrow">More than a destination</div><h2 data-hotel-support-heading>Hospitality, connected.</h2></div><p data-hotel-support-copy>Discover how the digital front door can open into a thoughtfully connected guest journey — from first arrival to the moment you return.</p></div><div class="actions"><button class="btn" data-go="explore">Explore the property</button><button class="btn ghost" style="color:var(--forest);border-color:#587264" data-go="intelligence">See how it connects</button></div></div></section>
+    <section class="screen" id="explore"><div class="section dark"><div class="section-head"><div><div class="eyebrow">Property discovery</div><h2 class="page-title">Discover your own<br>corner of the property.</h2></div><p>Move through a collection of imagined spaces. Select a setting to learn more and continue exploring. Visuals are illustrative, not a representation of the physical property.</p></div><div class="spaces" id="spaces"></div></div><div class="section"><div class="section-head"><div><div class="eyebrow">A considered stay</div><h2>Make room for you.</h2></div><p>Explore illustrative room concepts, then begin a simulated reservation journey.</p></div><button class="btn" data-go="rooms">Discover rooms&nbsp; ↗</button></div></section>
+    <section class="screen" id="rooms"><div class="section"><div class="section-head"><div><div class="eyebrow">Room discovery</div><h2 class="page-title">A space to settle in.</h2></div><p>Illustrative room categories for the concept. Names, features, prices and availability are not verified hotel information.</p></div><div class="rooms-grid" id="roomsGrid"></div></div></section>
+    <section class="screen" id="guest"><div class="section dark"><div class="section-head"><div><div class="eyebrow" data-guest-label>Venn Guest · Digital concierge</div><h2 class="page-title" data-guest-heading>Your stay, in<br>your hands.</h2></div><p data-guest-intro>A concept for a connected guest companion before, during and after a stay. Every request below is a local simulation and is not sent to hotel staff.</p></div><div class="split"><div class="guest-image"></div><div class="guest-panel"><div class="eyebrow" data-guest-panel-eyebrow>A glimpse of your guest space</div><h3 data-guest-greeting>Welcome to The Venn</h3><p data-guest-persona>A sample stay overview. No guest details are collected or stored.</p><div class="persona-signature"><span class="persona-identity"><b data-persona-name>Venn Host</b><span class="persona-separator" aria-hidden="true"> — </span><small data-persona-title>Your digital host</small></span></div><div class="stayline"><div><label>Arrival</label><b>Friday · 3:00 PM</b></div><div><label>Departure</label><b>Sunday · 11:00 AM</b></div></div><div class="service-list"><button class="service" data-service="Housekeeping"><b>Housekeeping</b><small>Request fresh towels or service</small></button><button class="service" data-service="Room service"><b>Room service</b><small>Ask about in-room dining</small></button><button class="service" data-service="Reception"><b>Reception</b><small>Get help with your stay</small></button><button class="service" data-service="Local guide"><b>Local guide</b><small>Discover nearby experiences</small></button></div><div class="feedback">How is your experience? <button data-feedback="1">☆</button><button data-feedback="2">☆</button><button data-feedback="3">☆</button><button data-feedback="4">☆</button><button data-feedback="5">☆</button><div class="feedback-note" id="guestNote">Sample guest view · Demo only</div></div></div></div></div></section>
+    <section class="screen" id="operations"><div class="section"><div class="section-head"><div><div class="eyebrow" data-ops-eyebrow>Operations · Concept preview</div><h2 class="page-title">A clearer view<br>of the day.</h2></div><p>Fictional sample data showing how room readiness, arrivals and service requests could come together. This dashboard is not connected to a property system.</p></div><div class="ops-layout"><aside class="ops-rail"><div class="ops-brand">THE VENN</div><div class="ops-label">OPERATIONS · DEMO</div><div class="ops-link on">Overview</div><div class="ops-link">Rooms</div><div class="ops-link">Housekeeping</div><div class="ops-link">Arrivals</div><div class="ops-link">Maintenance</div></aside><div class="ops-main"><div class="ops-top"><h2>Property overview</h2><span class="concept" style="color:#738276">${(HOTEL.hotel?.name||"SAMPLE PROPERTY").toUpperCase()} · FICTIONAL DATA</span></div><div class="ops-kpis"><div class="kpi"><small>Occupancy</small><b>78%</b></div><div class="kpi"><small>Arrivals today</small><b>12</b></div><div class="kpi"><small>Ready rooms</small><b>08</b></div><div class="kpi"><small>Open tasks</small><b>03</b></div></div><div class="ops-lower"><div class="ops-box"><h3>Room readiness</h3><table class="table"><thead><tr><th>Room</th><th>Category</th><th>Status</th></tr></thead><tbody><tr><td>204</td><td>Garden Room</td><td class="status">Ready</td></tr><tr><td>208</td><td>Studio Suite</td><td class="status warn">Cleaning</td></tr><tr><td>312</td><td>Signature Suite</td><td class="status">Ready</td></tr><tr><td>315</td><td>Garden Room</td><td class="status warn">Inspection</td></tr><tr><td>401</td><td>Studio Suite</td><td class="status">Ready</td></tr></tbody></table></div><div class="ops-box"><h3>Team attention</h3><div class="alert"><i></i><span>Room 208 · Housekeeping in progress<br><small>Updated 10 minutes ago · sample</small></span></div><div class="alert"><i></i><span>Room 315 · Final inspection pending<br><small>Updated 22 minutes ago · sample</small></span></div><div class="alert"><i></i><span>Guest request · Fresh towels<br><small>Simulated concierge request</small></span></div></div></div></div></div></div></section>
+    <section class="screen" id="intelligence">
+  <div class="section" style="background:#f7f5f0;color:#17231e">
+
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">Empire Intelligence · Management overview</div>
+        <h2 class="page-title">See the business.<br>Understand the experience.</h2>
+      </div>
+      <p>
+        A central view of hotel performance, guest activity and operational
+        efficiency.
+      </p>
+    </div>
+
+    <div class="concept" style="margin-bottom:24px">
+      ILLUSTRATIVE MANAGEMENT DATA · DEMONSTRATION
+    </div>
+
+    <!-- BUSINESS PERFORMANCE -->
+    <div class="ops-kpis">
+
+      <div class="kpi">
+        <small>Occupancy</small>
+        <b>78%</b>
+      </div>
+
+      <div class="kpi">
+        <small>Revenue</small>
+        <b>₦18.4m</b>
+      </div>
+
+      <div class="kpi">
+        <small>Reservations</small>
+        <b>126</b>
+      </div>
+
+      <div class="kpi">
+        <small>Guest requests</small>
+        <b>34</b>
+      </div>
+
+    </div>
+
+    <!-- PERFORMANCE -->
+    <div class="ops-lower" style="margin-top:24px">
+
+      <div class="ops-box" style="background:#ffffff;color:#17231e">
+        <h3>Business performance</h3>
+
+        <div class="alert">
+          <i></i>
+          <span>
+            Average room rate<br>
+            <b>₦85,000</b>
+          </span>
+        </div>
+
+        <div class="alert">
+          <i></i>
+          <span>
+            Revenue per available room<br>
+            <b>₦66,300</b>
+          </span>
+        </div>
+
+        <div class="alert">
+          <i></i>
+          <span>
+            Guest satisfaction<br>
+            <b>4.8 / 5.0</b>
+          </span>
+        </div>
+      </div>
+
+      <div class="ops-box">
+        <h3>Room performance</h3>
+
+        <div class="alert">
+          <i></i>
+          <span>Occupied rooms<br><b>38</b></span>
+        </div>
+
+        <div class="alert">
+          <i></i>
+          <span>Available rooms<br><b>7</b></span>
+        </div>
+
+        <div class="alert">
+          <i></i>
+          <span>Rooms requiring attention<br><b>3</b></span>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- GUEST EXPERIENCE -->
+    <div class="ops-box" style="margin-top:24px">
+
+      <h3>Guest experience</h3>
+
+      <div class="ops-kpis">
+
+        <div class="kpi">
+          <small>Housekeeping requests</small>
+          <b>14</b>
+        </div>
+
+        <div class="kpi">
+          <small>Dining requests</small>
+          <b>11</b>
+        </div>
+
+        <div class="kpi">
+          <small>Guest relations</small>
+          <b>6</b>
+        </div>
+
+        <div class="kpi">
+          <small>Concierge requests</small>
+          <b>3</b>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- DEPARTMENT PERFORMANCE -->
+    <div class="ops-box" style="margin-top:24px">
+
+      <h3>Department overview</h3>
+
+      <div style="overflow-x:auto">
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Department</th>
+              <th>Activity</th>
+              <th>Performance</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>Housekeeping</td>
+              <td>14 requests</td>
+              <td>Active</td>
+            </tr>
+
+            <tr>
+              <td>Restaurant</td>
+              <td>11 requests</td>
+              <td>Active</td>
+            </tr>
+
+            <tr>
+              <td>Reception</td>
+              <td>6 requests</td>
+              <td>Active</td>
+            </tr>
+
+            <tr>
+              <td>Concierge</td>
+              <td>3 requests</td>
+              <td>Active</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+    </div>
+
+    <div class="actions" style="justify-content:center;margin-top:40px">
+  <button
+    class="btn"
+    data-go="lobby"
+    style="background:#17231e;color:#ffffff;border:1px solid #17231e"
+  >
+    Return to the lobby ↗
+  </button>
+</div>
+
+  </div>
+</section>
+  </main><footer class="footer"><span data-footer-brand>The Venn · A Connected Hospitality Experience</span><span>Concept by TRACI Digital Agency · Strategy × Technology × Design</span></footer>
+  <div class="modal-back" id="modalBack" role="dialog" aria-modal="true" aria-label="Experience details"><div class="modal"><button class="modal-close" id="modalClose" aria-label="Close">×</button><div id="modalContent"></div></div></div>
+  <script src="config/hotel.config.js"></script>
+  <script>
+  const photo=(id,w=900)=>`https://images.unsplash.com/${id}?auto=format&fit=crop&w=${w}&q=83`;
+  let spaces=[], rooms=[];
+  const HOTEL=window.HOTEL_CONFIG||{};
+  const BRAND=HOTEL.brand||{}, GUEST=HOTEL.guestExperience||{};
+  if(HOTEL.rooms) rooms=HOTEL.rooms;
+  if(HOTEL.spaces) spaces=HOTEL.spaces;
+  function applyHotelIdentity(){
+    const root=document.documentElement;
+    Object.entries(BRAND.colors||{}).forEach(([key,value])=>root.style.setProperty(`--${key}`,value));
+    if(BRAND.fonts?.serif)root.style.setProperty('--serif',BRAND.fonts.serif);
+    if(BRAND.fonts?.sans)root.style.setProperty('--sans',BRAND.fonts.sans);
+    const hotel=HOTEL.hotel||{};
+    document.title=`${hotel.name||'Hotel'} — ${hotel.tagline||'A Connected Hospitality Experience'}`;
+    document.querySelector('.brand')?.setAttribute('aria-label',`${hotel.name||'Hotel'} virtual lobby`);
+    document.querySelector('meta[name="description"]')?.setAttribute('content',hotel.description||'A connected hospitality experience.');
+    const brandName=document.querySelector('.brand-name');
+    if(brandName)brandName.textContent=(hotel.name||'THE VENN').toUpperCase();
+    const brandMark=document.querySelector('.brandmark');
+    if(brandMark)brandMark.textContent=hotel.monogram||((hotel.name||'V').trim()[0]||'V').toUpperCase();
+    const brandSub=document.querySelector('.brand-sub');
+    if(brandSub)brandSub.textContent=hotel.tagline||'A CONNECTED HOSPITALITY EXPERIENCE';
+    const footer=document.querySelector('.footer span:first-child');
+    if(footer)footer.textContent=`${hotel.name||'The Venn'} · ${hotel.tagline||'A Connected Hospitality Experience'}`;
+    const ecosystemBrand=document.querySelector('[data-ecosystem-brand]');if(ecosystemBrand)ecosystemBrand.textContent=(hotel.shortName||hotel.name||'HOTEL').toUpperCase();
+    const opsBrand=document.querySelector('.ops-brand');
+    if(opsBrand)opsBrand.textContent=(hotel.name||'THE VENN').toUpperCase();
+    const guestLabel=GUEST.label||`${hotel.shortName||hotel.name||'Hotel'} Guest`;
+    document.querySelectorAll('[data-guest-label]').forEach(el=>el.textContent=`${guestLabel} · ${GUEST.descriptor||'Digital concierge'}`);
+    const greeting=document.querySelector('[data-guest-greeting]');
+    if(greeting)greeting.textContent=GUEST.greeting||`Welcome to ${hotel.name||'The Venn'}`;
+    const personaName=document.querySelector('[data-persona-name]');
+    if(personaName)personaName.textContent=GUEST.persona?.name||`${hotel.shortName||hotel.name||'Hotel'} Host`;
+    const personaTitle=document.querySelector('[data-persona-title]');
+    if(personaTitle)personaTitle.textContent=GUEST.persona?.title||'Your digital host';
+    const personaCopy=document.querySelector('[data-guest-persona]');
+    if(personaCopy)personaCopy.textContent=GUEST.welcomeMessage||'Your stay, brought together in one place. This is a sample guest view; no personal details are collected or stored.';
+    if(GUEST.services?.length){
+  document.querySelector('.service-list').innerHTML=GUEST.services.map(s=>`
+    <button class="service"
+      data-service="${s.type||s.name}"
+      data-service-label="${s.name}">
+      <b>${s.name}</b>
+      <small>${s.description||'Explore this service'}</small>
+    </button>
+  `).join('');
+}
+    const guestNav=document.querySelector('.nav [data-go="guest"]');
+    if(guestNav)guestNav.textContent=guestLabel;
+    const heroTitle=document.querySelector('#lobby h1');
+    if(heroTitle&&hotel.heroTitle)heroTitle.innerHTML=hotel.heroTitle;
+    const heroCopy=document.querySelector('#lobby .hero-copy p');
+    if(heroCopy&&hotel.description)heroCopy.textContent=hotel.description;
+    const heroEyebrow=document.querySelector('[data-hotel-eyebrow]');
+    if(heroEyebrow&&hotel.heroEyebrow)heroEyebrow.textContent=hotel.heroEyebrow;
+    const heroAction=document.querySelector('[data-hotel-primary-action]');
+    if(heroAction&&hotel.primaryAction)heroAction.textContent=hotel.primaryAction;
+    const heroSecondary=document.querySelector('[data-hotel-secondary-action]');
+    if(heroSecondary&&hotel.secondaryAction)heroSecondary.textContent=hotel.secondaryAction;
+    const guestHeading=document.querySelector('[data-guest-heading]');
+    if(guestHeading&&GUEST.heading)guestHeading.innerHTML=GUEST.heading;
+    const guestSectionIntro=document.querySelector('[data-guest-intro]');
+    if(guestSectionIntro&&GUEST.sectionIntro)guestSectionIntro.textContent=GUEST.sectionIntro;
+    const guestPanelEyebrow=document.querySelector('[data-guest-panel-eyebrow]');
+    if(guestPanelEyebrow&&GUEST.panelEyebrow)guestPanelEyebrow.textContent=GUEST.panelEyebrow;
+    const ecosystemCaption=document.querySelector('[data-ecosystem-caption]');
+    if(ecosystemCaption&&hotel.ecosystemCaption)ecosystemCaption.textContent=hotel.ecosystemCaption;
+    const opsEyebrow=document.querySelector('[data-ops-eyebrow]');
+    if(opsEyebrow&&hotel.operationsLabel)opsEyebrow.textContent=hotel.operationsLabel;
+    const navCta=document.querySelector('.nav .nav-cta');
+    if(navCta&&hotel.primaryAction)navCta.textContent=hotel.primaryAction;
+    const theme=document.querySelector('meta[name="theme-color"]');
+    if(theme&&BRAND.colors?.deep)theme.setAttribute('content',BRAND.colors.deep);
+    if(BRAND.images?.hero)document.querySelector('.hero').style.backgroundImage=`linear-gradient(90deg,rgba(16,13,11,.87),rgba(16,13,11,.28) 66%,rgba(16,13,11,.12)),linear-gradient(0deg,rgba(16,13,11,.65),transparent 60%),url("${BRAND.images.hero}")`;
+    if(BRAND.images?.guest)document.querySelector('.guest-image').style.backgroundImage=`url("${BRAND.images.guest}")`;
+    const supportHeading=document.querySelector('[data-hotel-support-heading]');
+    if(supportHeading&&hotel.supportHeading)supportHeading.textContent=hotel.supportHeading;
+    const supportCopy=document.querySelector('[data-hotel-support-copy]');
+    if(supportCopy&&hotel.supportCopy)supportCopy.textContent=hotel.supportCopy;
+    const footerBrand=document.querySelector('[data-footer-brand]');
+    if(footerBrand)footerBrand.textContent=`${hotel.name||'Hotel'} · ${hotel.tagline||'A Connected Hospitality Experience'}`;
+    const lobbyNav=document.querySelector('[data-nav-lobby]');
+    if(lobbyNav&&hotel.lobbyLabel)lobbyNav.textContent=hotel.lobbyLabel;
+    const exploreNav=document.querySelector('[data-nav-explore]');
+    if(exploreNav&&hotel.exploreLabel)exploreNav.textContent=hotel.exploreLabel;
+    const roomsNav=document.querySelector('[data-nav-rooms]');
+    if(roomsNav&&hotel.roomsLabel)roomsNav.textContent=hotel.roomsLabel;
+    const guestPanel=document.querySelector('.guest-panel');
+    if(guestPanel&&GUEST.persona?.avatar){
+      let avatar=guestPanel.querySelector('.persona-avatar-image');
+      if(!avatar){avatar=document.createElement('img');avatar.className='persona-avatar-image';avatar.alt='';guestPanel.querySelector('.persona-signature')?.prepend(avatar)}
+      avatar.src=GUEST.persona.avatar;
+    }
+  }
+  applyHotelIdentity();
+
+  const spacesEl=document.querySelector('#spaces'),roomsEl=document.querySelector('#roomsGrid');
+  spaces.forEach((s,i)=>{const el=document.createElement('article');el.className='space-card';el.tabIndex=0;el.setAttribute('role','button');el.setAttribute('aria-label',`Explore ${s.name} with a guided 360 degree concept tour`);el.innerHTML=`<img src="${photo(s.images[0])}" alt="Illustrative ${s.name.toLowerCase()} interior" loading="lazy"><span class="arrow">360° ↗</span><div class="space-info"><span>0${i+1} · ${s.kind}</span><h3>${s.name}</h3><p>${s.desc}</p></div>`;el.onclick=()=>showSpace(s);el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();showSpace(s)}};spacesEl.append(el)});
+  rooms.forEach(r=>{const el=document.createElement('article');el.className='room-card';el.innerHTML=`<img src="${photo(r.images[0])}" alt="Illustrative ${r.name.toLowerCase()} interior" loading="lazy"><div class="room-preview-strip" aria-label="Five illustrative room views">${r.images.map((src,i)=>`<button data-room="${r.name}" data-room-index="${i}" aria-label="Open ${r.name}, ${r.views[i]}"><img src="${photo(src,280)}" alt="" loading="lazy"></button>`).join('')}</div><div class="room-copy"><div class="tag">${r.tag}</div><h3>${r.name}</h3><p>${r.desc}</p><div class="features">${r.features.map(f=>`<span>${f}</span>`).join('')}</div><button class="text-button" data-room="${r.name}">VIEW ROOM · 360° TOUR&nbsp; ↗</button>&nbsp;&nbsp;<button class="text-button" data-book="${r.name}">RESERVE&nbsp; ↗</button></div>`;roomsEl.append(el)});
+  const modal=document.querySelector('#modalBack'),content=document.querySelector('#modalContent');function openModal(html){content.innerHTML=html;modal.classList.remove('tour-open','details-mode');modal.classList.add('open');document.body.style.overflow='hidden';modal.querySelector('.modal-close').focus()}function closeModal(){modal.classList.remove('open','tour-open','details-mode');document.body.style.overflow='';if(typeof roomTourTimer!=='undefined'&&roomTourTimer){clearInterval(roomTourTimer);roomTourTimer=null}if(typeof roomSeamTimer!=='undefined'&&roomSeamTimer){clearTimeout(roomSeamTimer);roomSeamTimer=null}if(typeof tourFinishTimer!=='undefined'&&tourFinishTimer){clearTimeout(tourFinishTimer);tourFinishTimer=null}}document.querySelector('#modalClose').onclick=closeModal;modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+  function showSpace(s){roomDetail({...s,tag:'Property discovery · Illustrative concept',features:[],isSpace:true,tourNote:'Follow five visual waypoints around this imagined space. The panoramic strip blends adjacent concept photographs into a guided 360° simulation; it is not a captured panorama.'},0)}
+  let activeRoom=null,roomViewIndex=0,roomTourTimer=null,roomSeamTimer=null,tourFinishTimer=null,tourPace=2200,tourKeepExploring=false,tourLap=0,tourReducedMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches,tourManualMotion=false;
+  const tourIndex=i=>((i%activeRoom.images.length)+activeRoom.images.length)%activeRoom.images.length;
+  const roomView=(r,i)=>{const shown=tourIndex(i),position=i+1,panels=[r.images[r.images.length-1],...r.images,r.images[0]],title=r.hotspots?.[shown]?.title||(r.features?.length?r.features[shown%r.features.length]:r.views[shown]),detail=r.hotspots?.[shown]?.detail||(r.features?.length?`${title} is one of the illustrative features in this sample room concept.`:`${r.views[shown]} offers a closer look at this imagined ${r.name.toLowerCase()}. ${r.desc}`),coords=[[30,58],[67,60],[42,49],[73,56],[54,67]][shown];return `<div class="tour-viewer" id="tourViewer"><div class="panorama-track" style="transform:translateX(-${position*13.5338346}%)">${panels.map((src,n)=>`<img src="${photo(src,1500)}" alt="Illustrative ${r.name} panorama view ${n===0?'wrap':n===panels.length-1?'wrap':n}: ${r.views[n===0?r.views.length-1:n===panels.length-1?0:n-1]}" draggable="false">`).join('')}</div><div class="tour-shade"></div><div class="tour-badge">◉ &nbsp; Illustrative concept panorama · ${String(shown*72).padStart(3,'0')}°</div><div class="tour-direction">${r.views[shown]} · ${shown*72}°</div><button class="scene-hotspot" data-hotspot-toggle aria-expanded="false" style="left:${coords[0]}%;top:${coords[1]}%" aria-label="Explore ${title}"><span class="hotspot-marker">+</span><span class="hotspot-label">${title}</span></button><aside class="hotspot-popover" data-hotspot-panel hidden><button class="hotspot-close" data-hotspot-close aria-label="Close hotspot">×</button><b>${title}</b><p>${detail}</p></aside><div class="tour-nav"><button data-tour-step="-1" aria-label="Rotate left">‹</button><button data-tour-step="1" aria-label="Rotate right">›</button></div></div>`};
+  function updateKeepButton(){const button=document.querySelector('[data-tour-keep]');if(button){button.textContent=tourReducedMotion&&!tourManualMotion&&tourKeepExploring?'Play guided tour':tourKeepExploring?'Resume auto tour':'Keep exploring';button.setAttribute('aria-pressed',String(tourKeepExploring))}const hint=document.querySelector('.immersive-hint');if(hint)hint.textContent=tourKeepExploring?'Explore freely · use arrows, hotspots, or drag':tourLap?'Second lap · choose a landmark or read about this space':'Guided tour in progress'}
+  function setTourLap(lap){tourLap=lap;const stage=document.querySelector('.immersive-stage');if(stage){stage.classList.toggle('first-lap',tourLap<1);stage.classList.toggle('second-lap',tourLap>=1)}updateKeepButton()}
+  function drawTour(noTransition=false){if(!activeRoom)return;const viewer=document.querySelector('#tourViewer');if(!viewer)return;const frame=document.createElement('div');frame.innerHTML=roomView(activeRoom,roomViewIndex);const replacement=frame.firstElementChild;viewer.replaceWith(replacement);const track=replacement.querySelector('.panorama-track');if(noTransition){track.style.transition='none';requestAnimationFrame(()=>{if(track.isConnected)track.style.transition=''})}const shown=tourIndex(roomViewIndex);document.querySelector('.tour-controls').innerHTML=`<div class="tour-dots">${activeRoom.images.map((_,n)=>`<button class="${n===shown?'active':''}" data-tour-index="${n}" aria-label="Rotate to ${n*72} degrees"></button>`).join('')}</div><span class="tour-count">${String(shown*72).padStart(3,'0')}° / 360°</span><select class="tour-speed" data-tour-speed aria-label="Guided tour pace"><option value="1600" ${tourPace===1600?'selected':''}>Quick</option><option value="2200" ${tourPace===2200?'selected':''}>Considered</option><option value="3400" ${tourPace===3400?'selected':''}>Leisurely</option></select><button class="tour-play" id="tourPlay" data-tour-toggle>${roomTourTimer?'Ⅱ Pause tour':'▷ Resume guided tour'}</button>`;document.querySelectorAll('.tour-thumbs [data-tour-index]').forEach(b=>b.classList.toggle('active',Number(b.dataset.tourIndex)===shown));updateKeepButton();initTourDrag()}
+  function stepTour(direction){if(!activeRoom||!direction)return;clearTimeout(roomSeamTimer);const count=activeRoom.images.length,next=roomViewIndex+Math.sign(direction);if(next>=count){roomViewIndex=count;drawTour();roomSeamTimer=setTimeout(()=>{if(roomViewIndex===count){roomViewIndex=0;drawTour(true);setTourLap(tourLap+1);if(tourLap>=2)tourFinishTimer=setTimeout(showTourDetails,850)}},450);return}if(next<0){roomViewIndex=-1;drawTour();roomSeamTimer=setTimeout(()=>{if(roomViewIndex===-1){roomViewIndex=count-1;drawTour(true)}},450);return}roomViewIndex=next;drawTour()}
+  function initTourDrag(){const viewer=document.querySelector('#tourViewer'),track=viewer?.querySelector('.panorama-track');if(!viewer||!track)return;let startX=null;viewer.addEventListener('pointerdown',e=>{if(e.target.closest('button'))return;startX=e.clientX;track.style.transition='none';viewer.setPointerCapture(e.pointerId)});viewer.addEventListener('pointermove',e=>{if(startX===null)return;const delta=e.clientX-startX;track.style.transform=`translateX(calc(-${(roomViewIndex+1)*13.5338346}% + ${delta}px))`});viewer.addEventListener('pointerup',e=>{if(startX===null)return;const delta=e.clientX-startX;startX=null;const step=Math.round(-delta/(Math.max(1,viewer.clientWidth)*.72));track.style.transition='';if(step)stepTour(step);else drawTour()});viewer.addEventListener('pointercancel',()=>{if(startX!==null){startX=null;drawTour()}})}
+  function showTourDetails(){clearInterval(roomTourTimer);roomTourTimer=null;clearTimeout(tourFinishTimer);tourFinishTimer=null;clearTimeout(roomSeamTimer);roomSeamTimer=null;modal.classList.add('details-mode');document.querySelector('#tourDetailsTitle')?.focus()}
+  function startGuidedTour(userInitiated=false){if(!activeRoom)return;clearInterval(roomTourTimer);clearTimeout(tourFinishTimer);if(tourReducedMotion&&!tourManualMotion&&!userInitiated){roomTourTimer=null;tourKeepExploring=true;setTourLap(Math.max(1,tourLap));return}tourKeepExploring=false;roomTourTimer=setInterval(()=>stepTour(1),tourPace);updateKeepButton()}
+  function roomDetail(r,index=0){clearInterval(roomTourTimer);roomTourTimer=null;clearTimeout(roomSeamTimer);clearTimeout(tourFinishTimer);tourKeepExploring=false;tourManualMotion=false;tourLap=0;activeRoom=r;roomViewIndex=index;const description=r.tourNote||`${r.desc} Five concept images blend into a guided 360° panorama simulation. This is not a captured panorama or verified room photography.`;const action=r.isSpace?`<button class="btn" data-go="rooms">Discover room concepts&nbsp; ↗</button>`:`<button class="btn" data-book="${r.name}">Begin simulated reservation&nbsp; ↗</button>`;openModal(`<div class="immersive-stage first-lap"><div class="room-tour">${roomView(r,index)}</div><div class="immersive-header"><span class="immersive-kicker">First-person concept tour · ${r.name}</span><div class="immersive-actions"><button class="tour-keep" data-tour-keep aria-pressed="false">Keep exploring</button><button data-tour-details>Read about this ${r.isSpace?'space':'room'} ↓</button></div></div><div class="immersive-hint" aria-live="polite">Guided tour in progress</div><div class="tour-controls"><div class="tour-dots">${r.images.map((_,n)=>`<button class="${n===index?'active':''}" data-tour-index="${n}" aria-label="Rotate to ${n*72} degrees"></button>`).join('')}</div><span class="tour-count">${String(index*72).padStart(3,'0')}° / 360°</span><select class="tour-speed" data-tour-speed aria-label="Guided tour pace"><option value="1600">Quick</option><option value="2200" selected>Considered</option><option value="3400">Leisurely</option></select><button class="tour-play" id="tourPlay" data-tour-toggle>Ⅱ Pause guided tour</button></div></div><section class="tour-details-panel" id="tourDetails"><header class="tour-details-head"><p>${(HOTEL.hotel?.shortName||HOTEL.hotel?.name||"Hotel")} Explore · Concept guide</p><button data-tour-replay>↻ Replay full-screen tour</button></header><div class="modal-body"><div class="eyebrow">${r.tag}</div><h2 id="tourDetailsTitle" tabindex="-1">${r.name}</h2><p>${description}</p><div class="tour-thumbs">${r.images.map((src,n)=>`<button class="${n===index?'active':''}" data-tour-index="${n}" aria-label="${r.views[n]}"><img src="${photo(src,320)}" alt="" loading="lazy"><span>${r.views[n]}</span></button>`).join('')}</div>${r.features.length?`<div class="features">${r.features.map(f=>`<span>${f}</span>`).join('')}</div>`:''}<p class="tour-note">Five views are blended into a guided panorama simulation. The concept images are illustrative, not a continuous capture of the physical hotel.</p>${action}</div></section>`);modal.classList.add('tour-open');const paceSelect=document.querySelector('[data-tour-speed]');if(paceSelect)paceSelect.value=String(tourPace);initTourDrag();startGuidedTour()}
+  function booking(name){openModal(`<div class="modal-body"><div class="eyebrow">${(HOTEL.hotel?.shortName||HOTEL.hotel?.name||"Hotel")} Stay · Demo journey</div><h2>Plan your stay.</h2><p>Begin a sample reservation journey for <b>${name}</b>. This demo does not check availability, create a booking or collect guest information.</p><div class="form-row"><div class="field"><label>Arrival date · example</label><input type="date" id="arrive"></div><div class="field"><label>Departure date · example</label><input type="date" id="depart"></div></div><div class="field"><label>Guests</label><select id="guests"><option>1 guest</option><option selected>2 guests</option><option>3 guests</option><option>4 guests</option></select></div><div class="actions"><button class="btn" id="continueBooking">Continue demo&nbsp; ↗</button></div><div class="feedback-note" id="bookingNote">Demo only · No live availability or reservation</div></div>`)}
+function serviceForm(type, label){
+  const descriptions={
+    housekeeping:'Choose the housekeeping service you need.',
+    dining:'Explore dining options and make an in-room request.',
+    reception:'Let our reception team know how we can assist.',
+    concierge:'Explore experiences and services around you.'
+  };
+
+  const title=label||type;
+  window.currentHotelService = { type, label: title };
+
+  let choices='';
+
+  if(type==='housekeeping'){
+    choices=`
+      <div class="field">
+        <label>What do you need?</label>
+        <select id="serviceChoice">
+          <option value="">Select a housekeeping service</option>
+          <option>Fresh towels</option>
+          <option>Room cleaning</option>
+          <option>Fresh bed linen</option>
+          <option>Toiletries replenishment</option>
+          <option>Laundry service</option>
+          <option>Turndown service</option>
+        </select>
+      </div>`;
+  }
+
+  if(type==='dining'){
+    choices=`
+      <div class="field">
+        <label>Choose your destination</label>
+        <select id="diningVenue">
+          <option value="">Select restaurant or bar</option>
+          <option value="Restaurant">Restaurant</option>
+          <option value="Bar">Bar</option>
+        </select>
+      </div>
+      <div class="field">
+        <label>Explore the menu</label>
+        <select id="serviceChoice" disabled>
+          <option value="">Choose a restaurant or bar first</option>
+        </select>
+      </div>`;
+  }
+
+  if(type==='reception'){
+    choices=`
+      <div class="field">
+        <label>How can we assist?</label>
+        <select id="serviceChoice">
+          <option value="">Select a request</option>
+          <option>Check-in assistance</option>
+          <option>Check-out assistance</option>
+          <option>Billing enquiry</option>
+          <option>Transportation</option>
+          <option>General assistance</option>
+          <option>Special assistance</option>
+        </select>
+      </div>`;
+  }
+
+  if(type==='concierge'){
+    choices=`
+      <div class="field">
+        <label>What would you like to explore?</label>
+        <select id="serviceChoice">
+          <option value="">Select an interest</option>
+          <option>Local attractions</option>
+          <option>Restaurants and cafés</option>
+          <option>Shopping</option>
+          <option>Nightlife</option>
+          <option>Transportation</option>
+          <option>Local experiences</option>
+        </select>
+      </div>`;
+  }
+
+  openModal(`
+    <div class="modal-body">
+      <div class="eyebrow">${HOTEL.guestExperience?.label||'Hotel Guest'} · Digital concierge</div>
+      <h2>${title}</h2>
+      <p>${descriptions[type]||'How can we help?'}</p>
+      ${choices}
+      <div class="field">
+        <label>Additional instructions · Optional</label>
+        <textarea id="serviceText" placeholder="Anything else we should know?"></textarea>
+      </div>
+      <div class="actions">
+        <button class="btn" id="sendService">Submit request&nbsp; ↗</button>
+      </div>
+      <div class="feedback-note" id="serviceNote">Demonstration only · Not connected to hotel staff</div>
+    </div>
+  `);
+
+  if(type==='dining'){
+    const venue=document.querySelector('#diningVenue');
+    const menu=document.querySelector('#serviceChoice');
+
+    venue.addEventListener('change',()=>{
+      const items={
+        Restaurant:['Breakfast selection','Starters','Main courses','Desserts','Chef recommendations'],
+        Bar:['Cocktails','Wines','Spirits','Soft drinks','Bar snacks']
+      };
+
+      menu.innerHTML='<option value="">Select a menu category</option>'+
+        (items[venue.value]||[]).map(item=>`<option>${item}</option>`).join('');
+
+      menu.disabled=!venue.value;
+    });
+  }
+}
+
+  document.addEventListener('click',e=>{const go=e.target.closest('[data-go]');if(go){e.preventDefault();const target=go.dataset.go;if(!document.getElementById(target))return;closeModal();document.querySelectorAll('.screen').forEach(s=>s.classList.toggle('active',s.id===target));document.querySelectorAll('.nav [data-go]').forEach(b=>b.classList.toggle('active',b.dataset.go===target));document.querySelector('#nav').classList.remove('open');window.scrollTo({top:0,behavior:'smooth'});return}const tourStep=e.target.closest('[data-tour-step]');if(tourStep){stepTour(Number(tourStep.dataset.tourStep));return}const tourIndex=e.target.closest('[data-tour-index]');if(tourIndex){roomViewIndex=Number(tourIndex.dataset.tourIndex);drawTour();return}if(e.target.closest('[data-tour-toggle]')){if(roomTourTimer){clearInterval(roomTourTimer);roomTourTimer=null}else{roomTourTimer=setInterval(()=>stepTour(1),2400)}drawTour();return}const room=e.target.closest('[data-room]');if(room){const card=room.closest('.room-card');if(card&&room.dataset.roomIndex!==undefined){const cover=card.querySelector(':scope > img');const roomData=rooms.find(r=>r.name===room.dataset.room);cover.src=photo(roomData.images[Number(room.dataset.roomIndex)]);cover.alt=`Illustrative ${roomData.name}: ${roomData.views[Number(room.dataset.roomIndex)]}`}roomDetail(rooms.find(r=>r.name===room.dataset.room),Number(room.dataset.roomIndex)||0);return}const book=e.target.closest('[data-book]');if(book){booking(book.dataset.book);return}const service=e.target.closest('[data-service]');if(service){serviceForm(service.dataset.service, service.dataset.serviceLabel);return}const star=e.target.closest('[data-feedback]');if(star){const n=+star.dataset.feedback;document.querySelectorAll('[data-feedback]').forEach((x,i)=>x.textContent=i<n?'★':'☆');document.querySelector('#guestNote').textContent='Thank you — your sample feedback is noted on this screen.';return}if(e.target.id==='continueBooking'){const a=document.querySelector('#arrive').value,d=document.querySelector('#depart').value,n=document.querySelector('#bookingNote');if(!a||!d){n.textContent='Choose example dates to continue this demo.';return}if(d<=a){n.textContent='Please choose a later example departure date.';return}n.textContent='Your sample stay preferences are ready. No reservation has been made.';return}
+const activityAction=e.target.closest('[data-activity-action]');
+
+if(activityAction){
+  const activity=window.hotelActivity||[];
+  const item=activity.find(a=>a.id===activityAction.dataset.activityId);
+
+  if(!item)return;
+
+  const nextStatus={
+    acknowledge:'Acknowledged',
+    progress:'In progress',
+    complete:'Complete'
+  };
+
+  item.status=nextStatus[activityAction.dataset.activityAction]||item.status;
+
+  renderOpsView(opsView);
+  return;
+}
+if(e.target.id==='sendService'){
+  const note = document.querySelector('#serviceNote');
+  const input = document.querySelector('#serviceText');
+  const choice = document.querySelector('#serviceChoice');
+  const venue = document.querySelector('#diningVenue');
+
+  const service = window.currentHotelService || {};
+  const details = input?.value.trim() || '';
+  const selection = choice?.value || '';
+  const destination = venue?.value || '';
+
+  if(!selection && !details){
+    note.textContent = 'Please select a service or add instructions.';
+    return;
+  }
+
+  const departments = {
+    housekeeping: 'Housekeeping',
+    dining: 'Restaurant',
+    reception: 'Reception',
+    concierge: 'Concierge'
+  };
+
+  const requestDetails = [
+    destination,
+    selection,
+    details
+  ].filter(Boolean).join(' · ');
+
+  window.hotelActivity = window.hotelActivity || [];
+
+  console.log('Saving guest request:', window.hotelActivity);
+  window.hotelActivity.unshift({
+    id: 'ACT-' + Date.now(),
+    type: service.type,
+    service: service.label || 'Guest request',
+    details: requestDetails,
+    department: departments[service.type] || 'Reception',
+    room: '208',
+    guest: HOTEL.guestExperience?.persona?.name || 'Demo Guest',
+    status: 'New',
+    createdAt: new Date().toLocaleTimeString()
+  });
+
+  note.textContent = 'Your request has been added to the demo activity.';
+  e.target.disabled = true;
+  e.target.textContent = 'Request submitted';
+
+  return;
+}
+});
+  const opsRooms=HOTEL.operations?.rooms||[
+    {id:'204',type:'Garden Room',status:'Ready',note:'Inspected and prepared for an upcoming arrival.'},
+    {id:'208',type:'Studio Suite',status:'Cleaning',note:'Departure clean underway. Fresh towels requested.'},
+    {id:'312',type:'Signature Suite',status:'Ready',note:'Turn-down completed. Room is ready.'},
+    {id:'315',type:'Garden Room',status:'Inspection',note:'Final room check is waiting to be completed.'},
+    {id:'401',type:'Studio Suite',status:'Occupied',note:'In-house guest. Scheduled service is tomorrow.'},
+    {id:'502',type:'Signature Suite',status:'Maintenance',note:'Sample maintenance hold: bedside reading light.'}
+  ];
+  const opsTasks=HOTEL.operations?.tasks||[
+    {id:'task-208',room:'208',title:'Departure clean',team:'Housekeeping · Sample team',status:'In progress',time:'Started 10 minutes ago'},
+    {id:'task-315',room:'315',title:'Final room inspection',team:'Housekeeping · Sample team',status:'Pending',time:'Arrival expected this afternoon'},
+    {id:'task-204',room:'204',title:'Prepare welcome amenities',team:'Housekeeping · Sample team',status:'Pending',time:'Before next arrival'},
+    {id:'task-312',room:'312',title:'Refresh towels',team:'Housekeeping · Sample request',status:'Done',time:'Completed 9:24 AM'}
+  ];
+  let opsView='overview',opsRoomFilter='all',opsTaskFilter='all',opsSelectedRoom='208';
+  const opsViewNames={
+  overview:HOTEL.operations?.labels?.overview||'Property overview',
+  rooms:HOTEL.operations?.labels?.rooms||'Rooms & readiness',
+  housekeeping:HOTEL.operations?.labels?.housekeeping||'Housekeeping',
+  arrivals:HOTEL.operations?.labels?.arrivals||'Arrivals & departures',
+  maintenance:HOTEL.operations?.labels?.maintenance||'Maintenance',
+  guestActivity:'Guest activity'
+};
+  const opsNavItems=Object.entries(opsViewNames).map(([id,label])=>`<button class="ops-link ${id==='overview'?'on':''}" data-ops-view="${id}" aria-current="${id==='overview'?'page':'false'}">${label}</button>`).join('');
+  document.querySelector('.ops-rail').innerHTML=`<div class="ops-brand">${(HOTEL.hotel?.name||"HOTEL").toUpperCase()}</div><div class="ops-label">${HOTEL.hotel?.operationsShortLabel||'OPERATIONS · DEMO'}</div><nav class="ops-nav" aria-label="Operations sections">${opsNavItems}</nav>`;
+  document.querySelector('.ops-main').innerHTML=`<div class="ops-top"><h2 id="opsTitle">Property overview</h2><span class="concept" style="color:#738276">${(HOTEL.hotel?.name||"SAMPLE PROPERTY").toUpperCase()} · FICTIONAL DATA</span></div><div class="ops-content" id="opsContent"></div>`;
+  const opsStatus=s=>`<span class="status ${s==='Ready'||s==='Done'?'':'warn'}">${s}</span>`;
+  const opsFilter=(name,value,current)=>`<button class="ops-filter ${current===value?'active':''}" data-${name}="${value}">${value==='all'?'All':value==='attention'?'Needs attention':value==='open'?'Open tasks':value==='done'?'Completed':'Ready'}</button>`;
+  function renderOpsView(view=opsView){opsView=view;document.querySelector('#opsTitle').textContent=opsViewNames[view];document.querySelectorAll('[data-ops-view]').forEach(b=>{const active=b.dataset.opsView===view;b.classList.toggle('on',active);b.setAttribute('aria-current',active?'page':'false')});const root=document.querySelector('#opsContent');
+if(view==='overview'){
+  const ready=opsRooms.filter(r=>r.status==='Ready').length;
+
+  const guestRequests=(window.hotelActivity||[]).filter(
+    item=>item.status!=='Complete'
+  );
+
+  const open=opsTasks.filter(t=>t.status!=='Done').length+guestRequests.length;
+
+  const attention=[
+    ...opsTasks.filter(t=>t.status!=='Done').map(t=>({
+      room:t.room,
+      title:t.title,
+      status:t.status,
+      time:t.time,
+      source:'housekeeping'
+    })),
+    ...guestRequests.map(item=>({
+      room:item.room,
+      title:item.service,
+      status:item.status,
+      time:item.createdAt,
+      source:'guestActivity'
+    }))
+  ].slice(0,3);
+
+  root.innerHTML=`
+    <div class="ops-kpis">
+      <div class="kpi"><small>Occupancy</small><b>78%</b></div>
+      <div class="kpi"><small>Arrivals today</small><b>12</b></div>
+      <div class="kpi"><small>Ready rooms</small><b>${String(ready).padStart(2,'0')}</b></div>
+      <div class="kpi"><small>Open tasks</small><b>${String(open).padStart(2,'0')}</b></div>
+    </div>
+
+    <div class="ops-lower">
+      <div class="ops-box">
+        <h3>Room readiness <small>· Select a room</small></h3>
+        <div style="overflow-x:auto">
+          <table class="table">
+            <thead>
+              <tr><th>Room</th><th>Category</th><th>Status</th></tr>
+            </thead>
+            <tbody>
+              ${opsRooms.slice(0,5).map(r=>`
+                <tr data-op-room="${r.id}" tabindex="0" role="button" aria-label="Open room ${r.id}">
+                  <td>${r.id}</td>
+                  <td>${r.type}</td>
+                  <td>${opsStatus(r.status)}</td>
+                </tr>
+              `).join('')}
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="ops-box">
+        <h3>Team attention</h3>
+
+        ${attention.length?attention.map(t=>`
+          <div class="alert">
+            <i></i>
+            <span>
+              Room ${t.room} · ${t.title}<br>
+              <small>${t.status} · ${t.time}</small>
+            </span>
+          </div>
+        `).join(''):'<p>No outstanding tasks.</p>'}
+
+        <button class="text-button" data-ops-view="housekeeping">
+          OPEN HOUSEKEEPING&nbsp; ↗
+        </button>
+
+        <button class="text-button" data-ops-view="guestActivity">
+          OPEN GUEST ACTIVITY&nbsp; ↗
+        </button>
+      </div>
+    </div>
+  `;
+  return;
+}
+    if(view==='rooms'){const filtered=opsRooms.filter(r=>opsRoomFilter==='all'||(opsRoomFilter==='ready'?r.status==='Ready':!['Ready','Occupied'].includes(r.status)));const selected=opsRooms.find(r=>r.id===opsSelectedRoom)||filtered[0]||opsRooms[0];root.innerHTML=`<div class="ops-toolbar"><p style="margin:0;color:#758178;font-size:11px">Select a sample room to review its readiness and linked service activity.</p><div class="ops-filters">${opsFilter('room-filter','all',opsRoomFilter)}${opsFilter('room-filter','ready',opsRoomFilter)}${opsFilter('room-filter','attention',opsRoomFilter)}</div></div><div class="ops-lower" style="grid-template-columns:1.1fr .9fr;margin-top:0"><div class="ops-room-list">${filtered.map(r=>`<button class="ops-room-row ${r.id===selected.id?'selected':''}" data-op-room="${r.id}"><span><b>Room ${r.id} · ${r.type}</b><small>${r.note}</small></span>${opsStatus(r.status)}</button>`).join('')||'<div class="ops-box">No rooms match this view.</div>'}</div><div class="ops-detail"><h3>Room ${selected.id}</h3><p>${selected.type} · ${opsStatus(selected.status)}</p><p>${selected.note}</p>${selected.status!=='Ready'&&selected.status!=='Occupied'?`<button class="ops-action" data-room-ready="${selected.id}">Simulate room ready</button>`:''}<button class="ops-action secondary" style="margin-left:6px" data-ops-view="housekeeping">View housekeeping</button></div></div>`;return}
+if(view==='housekeeping'){
+  const guestTasks=(window.hotelActivity||[]).filter(item=>item.type==='housekeeping');
+
+  const tasks=opsTasks.filter(t=>
+    opsTaskFilter==='all'||
+    (opsTaskFilter==='open'?t.status!=='Done':t.status==='Done')
+  );
+
+  const guestRequests=guestTasks.filter(item=>
+    opsTaskFilter==='all'||
+    (opsTaskFilter==='open'?item.status!=='Complete':item.status==='Complete')
+  );
+
+  root.innerHTML=`
+    <div class="ops-toolbar">
+      <p style="margin:0;color:#758178;font-size:11px">
+        Housekeeping tasks and guest requests.
+      </p>
+      <div class="ops-filters">
+        ${opsFilter('task-filter','all',opsTaskFilter)}
+        ${opsFilter('task-filter','open',opsTaskFilter)}
+        ${opsFilter('task-filter','done',opsTaskFilter)}
+      </div>
+    </div>
+
+    <div class="ops-task-list">
+      ${tasks.map(t=>`
+        <article class="ops-task">
+          <div>
+            <h3>Room ${t.room} · ${t.title}</h3>
+            <p>${t.team}<br>${t.time}</p>
+            <div style="margin-top:9px">${opsStatus(t.status)}</div>
+          </div>
+          <button class="ops-action ${t.status==='Done'?'secondary':''}"
+            data-task-toggle="${t.id}">
+            ${t.status==='Done'?'Reopen task':'Mark complete'}
+          </button>
+        </article>
+      `).join('')}
+
+      ${guestRequests.map(item=>`
+        <article class="ops-task">
+          <div>
+            <h3>Room ${item.room} · ${item.service}</h3>
+            <p>${item.guest} · Guest request<br>${item.createdAt}</p>
+            <p>${item.details}</p>
+            <div style="margin-top:9px">${opsStatus(item.status)}</div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px">
+              ${item.status==='New'?`
+                <button class="btn" data-activity-action="acknowledge" data-activity-id="${item.id}">Acknowledge</button>
+              `:''}
+              ${item.status==='Acknowledged'?`
+                <button class="btn" data-activity-action="progress" data-activity-id="${item.id}">Start request</button>
+              `:''}
+              ${item.status==='In progress'?`
+                <button class="btn" data-activity-action="complete" data-activity-id="${item.id}">Mark complete</button>
+              `:''}
+            </div>
+          </div>
+        </article>
+      `).join('')}
+
+      ${!tasks.length&&!guestRequests.length?
+        '<div class="ops-box">No housekeeping tasks match this view.</div>':''}
+    </div>`;
+  return;
+}
+    if(view==='guestActivity'){
+  const activity=window.hotelActivity||[];
+
+  const safe=value=>String(value??'').replace(/[&<>"']/g,c=>({
+    '&':'&amp;',
+    '<':'&lt;',
+    '>':'&gt;',
+    '"':'&quot;',
+    "'":'&#39;'
+  }[c]));
+
+  root.innerHTML=`
+    <div class="ops-toolbar">
+      <p style="margin:0;color:#758178;font-size:11px">
+        Guest requests received through this demonstration.
+      </p>
+      <span class="concept">
+        ${activity.length} REQUEST${activity.length===1?'':'S'}
+      </span>
+    </div>
+
+    <div class="ops-task-list">
+      ${activity.length?activity.map(item=>`
+        <article class="ops-task">
+          <div>
+            <h3>${safe(item.service)} · Room ${safe(item.room)}</h3>
+            <p>${safe(item.guest)} · ${safe(item.department)}<br>
+            ${safe(item.createdAt)}</p>
+            <p>${safe(item.details)}</p>
+
+            <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px">
+              ${item.status==='New'?`
+                <button class="btn" data-activity-action="acknowledge" data-activity-id="${safe(item.id)}">Acknowledge</button>
+              `:''}
+
+              ${item.status==='Acknowledged'?`
+                <button class="btn" data-activity-action="progress" data-activity-id="${safe(item.id)}">Start request</button>
+              `:''}
+
+              ${item.status==='In progress'?`
+                <button class="btn" data-activity-action="complete" data-activity-id="${safe(item.id)}">Mark complete</button>
+              `:''}
+            </div>
+          </div>
+
+          ${opsStatus(item.status)}
+        </article>
+      `).join(''):'<div class="ops-box"><h3>No guest requests yet</h3><p>Requests submitted through the guest experience will appear here.</p></div>'}
+    </div>`;
+
+  return;
+}
+root.innerHTML=`<div class="ops-task-list">${[{id:'mx-1',room:'502',title:'Bedside reading light',team:'Engineering · Sample work order',status:'Pending',time:'Reported 8:45 AM'},{id:'mx-2',room:'315',title:'Bathroom seal inspection',team:'Engineering · Preventive check',status:'In progress',time:'Assigned 9:10 AM'}].map(t=>`<article class="ops-task"><div><h3>Room ${t.room} · ${t.title}</h3><p>${t.team}<br>${t.time}</p></div>${opsStatus(t.status)}</article>`).join('')}</div>`;
+  }
+  renderOpsView();
+  document.addEventListener('click',e=>{const nav=e.target.closest('[data-ops-view]');if(nav){renderOpsView(nav.dataset.opsView);return}const room=e.target.closest('[data-op-room]');if(room){opsSelectedRoom=room.dataset.opRoom;renderOpsView('rooms');return}const roomFilter=e.target.closest('[data-room-filter]');if(roomFilter){opsRoomFilter=roomFilter.dataset.roomFilter;renderOpsView('rooms');return}const taskFilter=e.target.closest('[data-task-filter]');if(taskFilter){opsTaskFilter=taskFilter.dataset.taskFilter;renderOpsView('housekeeping');return}const ready=e.target.closest('[data-room-ready]');if(ready){const target=opsRooms.find(r=>r.id===ready.dataset.roomReady);if(target){target.status='Ready';target.note='Room readiness updated in this local demo.';opsSelectedRoom=target.id;renderOpsView('rooms')}return}const toggle=e.target.closest('[data-task-toggle]');if(toggle){const task=opsTasks.find(t=>t.id===toggle.dataset.taskToggle);if(task){task.status=task.status==='Done'?'Pending':'Done';renderOpsView('housekeeping')}return}});
+  document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches('tr[data-op-room]')){e.preventDefault();e.target.click()}});
+  document.addEventListener('click',e=>{const details=e.target.closest('[data-tour-details]');const replay=e.target.closest('[data-tour-replay]');const index=e.target.closest('[data-tour-index]');const toggle=e.target.closest('[data-tour-toggle]');const keep=e.target.closest('[data-tour-keep]');const hotspot=e.target.closest('[data-hotspot-toggle]');const hotspotClose=e.target.closest('[data-hotspot-close]');if(hotspot){const viewer=hotspot.closest('.tour-viewer'),panel=viewer.querySelector('[data-hotspot-panel]'),open=hotspot.getAttribute('aria-expanded')==='true';hotspot.setAttribute('aria-expanded',String(!open));panel.hidden=open;e.stopImmediatePropagation();return}if(hotspotClose){const viewer=hotspotClose.closest('.tour-viewer');viewer.querySelector('[data-hotspot-panel]').hidden=true;viewer.querySelector('[data-hotspot-toggle]').setAttribute('aria-expanded','false');e.stopImmediatePropagation();return}if(details){e.preventDefault();showTourDetails();e.stopImmediatePropagation();return}if(replay){e.preventDefault();roomDetail(activeRoom,0);e.stopImmediatePropagation();return}if(keep){e.preventDefault();if(tourKeepExploring){if(tourReducedMotion&&!tourManualMotion){tourManualMotion=true;startGuidedTour(true)}else{tourKeepExploring=false;startGuidedTour()}}else{tourKeepExploring=true;clearInterval(roomTourTimer);roomTourTimer=null;clearTimeout(tourFinishTimer);tourFinishTimer=null;updateKeepButton()}drawTour();e.stopImmediatePropagation();return}if(index){e.preventDefault();roomViewIndex=Number(index.dataset.tourIndex);if(modal.classList.contains('details-mode')){modal.classList.remove('details-mode');drawTour();startGuidedTour()}else drawTour();e.stopImmediatePropagation();return}if(toggle){e.preventDefault();if(roomTourTimer){clearInterval(roomTourTimer);roomTourTimer=null;clearTimeout(tourFinishTimer);tourFinishTimer=null}else startGuidedTour();drawTour();e.stopImmediatePropagation()}},true);
+  document.addEventListener('change',e=>{const pace=e.target.closest('[data-tour-speed]');if(!pace)return;tourPace=Number(pace.value)||2200;if(roomTourTimer)startGuidedTour()});
+  document.querySelector('#menuToggle').onclick=()=>document.querySelector('#nav').classList.toggle('open');
+  </script>
+</body>
+</html>
